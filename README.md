@@ -4,6 +4,29 @@ Pre-class installation instructions for the **Hands-On Generative Artificial Int
 
 Please complete the setup for your operating system **before the first day of class**.
 
+## Running Labs in Google Colab (No Install)
+
+Every hands-on lab in this course runs in Google Colab with nothing to install on your machine. This is the recommended path for class.
+
+| Step | What to do |
+|:-----|:-----------|
+| **1. Google account** | Sign in to a Google account that can access [Google Colab](https://colab.research.google.com). |
+| **2. Open a lab** | Each lab notebook in the companion repository starts with an "Open in Colab" badge. Click it to launch the notebook in your browser. |
+| **3. Install per lab** | The first cell of each notebook runs a scoped `pip install` for that lab only. Run it once per session. |
+| **4. Save your work** | Use "File > Save a copy in Drive" to keep your edits. |
+
+Labs run on the free Colab CPU or T4 runtime. No CUDA GPU, paid tier, or local install is required.
+
+> [!NOTE]
+> Lab notebooks live in the `gen-ai-companion-intuite` companion repository, organized as `day1/`, `day2/`, `day3/`, and `capstone/`, each with `start/` and `solution/` notebooks. Your instructor will share the exact links.
+
+> [!TIP]
+> API-based labs use a shared `llm_client.py` wrapper. In Colab it is pulled in from a setup cell, so you only need an API key (or corporate gateway token) available in the notebook.
+
+## Local Install (Optional)
+
+If you prefer to run labs on your own machine instead of Colab, follow the OS-specific guide below and the [`test-setup/`](./test-setup/) verification project. Local setup is optional; the course runs end to end in Colab.
+
 ## Installation Guides
 
 Click on the link for your operating system to view the detailed setup guide.

@@ -34,10 +34,11 @@ numpy>=1.26.0
 pandas>=2.2.0
 scikit-learn>=1.5.0
 matplotlib>=3.9.0
+sentence-transformers>=3.0.0
 
 # Vector stores (Day 3 RAG lab — choose one per class)
 faiss-cpu>=1.8.0
-# chromadb>=0.5.0
+chromadb>=0.5.0
 
 # Utilities
 requests>=2.32.0
